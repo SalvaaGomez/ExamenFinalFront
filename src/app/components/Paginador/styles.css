@@ -1,0 +1,31 @@
+
+.paginacion {
+  margin-top: 40px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.paginacion button {
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: 0.2s;
+}
+.paginacion button:hover {
+  background: #3e3e3e;
+  transform: translateY(-2px);
+}
+.paginacion button:disabled {
+  background: #777;
+  color: #ccc;
+  cursor: not-allowed;
+}
+.activo{
+  color: #fff;
+  background: #874caf;
+}
+.paginacion span {
+  color: #bbb;
+}

@@ -1,0 +1,52 @@
+.characterPage{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.backButton{
+    padding: 8px 14px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.backButton:hover {
+    background: #3e3e3e;
+    transform: translateY(-2px);
+}
+
+.characterCard{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    background-color: rgba(0, 0, 0, 0.2);
+    border-radius: 10px;
+    width: 80%;
+    gap:20px;
+}
+
+.fotoContainer{
+    border-radius: 50%;
+    padding: 10px;
+}
+.infoContainer{
+    display: flex;
+    flex-direction: column;
+    gap:10px;
+}
+
+.textContainer{
+    display: flex;
+    flex-direction: column;
+    gap:5px;
+}
+.caracteristicas{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}

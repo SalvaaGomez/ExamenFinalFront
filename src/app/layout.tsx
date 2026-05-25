@@ -24,7 +24,12 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className={`${geistSans.variable} ${geistMono.variable}`}>
-      <body>{children}</body>
+      <body>
+        <div className="main-container">
+          <h1>Busqueda Api Rick y Morty</h1>
+          {children}
+        </div>
+      </body>
     </html>
   );
 }

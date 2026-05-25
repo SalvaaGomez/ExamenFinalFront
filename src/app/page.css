@@ -1,0 +1,53 @@
+.home{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+}
+.ContainerCharacters{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+    color: #000;
+    align-items: center;
+    
+}
+.searchContainer{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 20px;
+}
+.searchContainer input {
+    height: 20px;
+    border-radius: 15px;
+    padding: 10px;
+}
+
+.searchContainer .searchButton button{
+    height: 30px;
+    border-radius: 15px;
+    padding: 10px;
+}
+
+.searchButton  {
+
+    padding: 8px 14px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    transition: 0.2s;
+    height: 40px;
+}
+
+.searchButton:hover {
+    background: #3e3e3e;
+    transform: translateY(-2px);
+    color:#fff;
+}
+
+.ContainerCharacters a{
+    text-decoration: none;
+    color: #000;
+}
